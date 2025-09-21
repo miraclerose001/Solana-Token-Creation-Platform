@@ -1,5 +1,7 @@
 # Solana Token 2022 Creation Platform: [Demo](https://solana-token-creation-platform-ncik.vercel.app)
 
+# Rusty - Solana Professional Developer 
+
 ## 🚀 Key Use Cases  
 - **Creator Economy**  
   - Launch community tokens for fan engagement  
