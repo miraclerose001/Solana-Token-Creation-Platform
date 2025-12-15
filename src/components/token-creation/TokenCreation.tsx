@@ -23,7 +23,6 @@ const TokenCreation = ({
 }: // pubKey,
 // initialFee,
 {
-  // initialFee: number;
   // pubKey: string | null;
   setError: Dispatch<SetStateAction<string | null>>;
   setMintAddress: Dispatch<SetStateAction<string | null>>;
